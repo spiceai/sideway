@@ -16,7 +16,6 @@ edition = "2021"
 
 [dependencies]
 rdma-mummy-sys = "0.2.4"
-tabled = "0.18"
 libc = "0.2"
 os_socketaddr = "0.2"
 bitmask-enum = "2.2"
@@ -34,4 +33,5 @@ byte-unit = "5.1"
 proptest = "1.6"
 anyhow = "1.0"
 termtree = "0.5"
+tabled = "0.18"
 polling = "3.10"
